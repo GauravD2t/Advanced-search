@@ -17,7 +17,11 @@ on things we will look for in your PR.
 
 We also provide a [Code Style Guide](CODE_STYLE.md) (detailing how to format your code) and a [Code Conventions Guide](CODE_CONVENTIONS.md) (detailing established coding best practices).
 
-If you use AI / LLM tools to help write code, please be aware of our [AI Contribution Policy](https://wiki.lyrasis.org/display/DSPACE/AI+Contribution+Policy). We allow for AI usage in development. But we ask you to disclose any AI usage and describe how you verified any generated code.
+If you use AI / LLM tools to help write code, please be aware of our [AI Contribution Policy](https://wiki.lyrasis.org/display/DSPACE/AI+Contribution+Policy). We allow for AI usage in development, but:
+
+* A human must submit the PR, write its description, and remain fully accountable for it. You must understand, and be able to explain, every part of your contribution.
+* You must disclose AI usage in the "AI Disclosure" section of the Pull Request Template, and describe how you verified any generated code for security, efficiency, accuracy, licensing and coding standards.
+* If AI tools authored a commit, the commit message must clearly attribute the AI tools used (e.g. `Assisted-by: <Name of AI> [Model Used]`).
 
 Additional details on the code contribution process can be found in our [Code Contribution Guidelines](https://wiki.lyrasis.org/display/DSPACE/Code+Contribution+Guidelines)
 

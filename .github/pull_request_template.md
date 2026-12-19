@@ -30,6 +30,13 @@ If AI tools were ONLY used for incidental assistance (such as spelling/grammar c
 
 (Example: "AI assisted me in investigating the bug and generated a suggested patch. I reviewed, modified and tested the code. No AI was used for the PR description.")
 
+**If "Yes", I confirm that:**
+   - [ ] I am the human author of this PR and I am accountable for it. I fully understand every part of it and can explain it.
+   - [ ] Any AI-generated or AI-assisted code was reviewed for security, efficiency and accuracy.
+   - [ ] Any AI-generated or AI-assisted code complies with all licensing and legal requirements, and does not include code from libraries with incompatible licenses.
+   - [ ] Any AI-generated or AI-assisted code adheres to the project's coding standards.
+   - [ ] The PR description was written by me. (AI tools may be used for translation only.)
+
 ## Checklist
 _This checklist provides a reminder of what we are going to look for when reviewing your PR. You do not need to complete this checklist prior creating your PR (draft PRs are always welcome).
 However, reviewers may request that you complete any actions in this list if you have not done so. If you are unsure about an item in the checklist, don't hesitate to ask. We're here to help!_
